@@ -1,0 +1,1 @@
+"""Stock catalog package boundary."""

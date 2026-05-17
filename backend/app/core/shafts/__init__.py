@@ -1,0 +1,1 @@
+"""Shaft analysis package boundary."""

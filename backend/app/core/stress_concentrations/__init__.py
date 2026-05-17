@@ -1,0 +1,1 @@
+"""Stress concentration package boundary."""
